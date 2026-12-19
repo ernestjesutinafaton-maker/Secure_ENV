@@ -118,3 +118,7 @@ python -m unittest discover -s tests -v
 - Le hook peut être contourné avec `git commit --no-verify`.
 - Le hook enregistre le chemin absolu de Python et du script : relancez
   `--install-hook` si vous déplacez l'un des deux.
+
+## Licence
+
+MIT, voir le fichier [LICENSE](LICENSE).
